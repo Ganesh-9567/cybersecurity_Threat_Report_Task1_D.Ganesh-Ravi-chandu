@@ -1,0 +1,2 @@
+# cybersecurity_Threat_Report_Task1_D.Ganesh-Ravi-chandu
+🔐 Cybersecurity Threat Intelligence Report | 2026  A comprehensive threat intelligence report analyzing five major  modern cyber threats — AI-Powered Phishin.  Prepared as part of the Sumerix Global Cybersecurity &amp; Ethical  Hacking Internship Program (Task 1 | 2026).  Sources: CISA | IBM X-Force | KrebsOnSecurity | IBM Cost of a Data Breach Report
